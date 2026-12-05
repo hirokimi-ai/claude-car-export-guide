@@ -291,6 +291,19 @@ Then write it as short, specific bullet points, under 200 lines. Show it to me b
   <li><a href="https://code.claude.com/docs/en/memory">How Claude remembers your project (CLAUDE.md)</a><span class="tag">Official</span><span>Where the files go, /init, /memory and auto memory, explained in detail.</span></li>
 </ul>
 
+<h3 id="compact">Extra — When a chat gets long: /compact and /clear</h3>
+<p class="note">Claude can only keep so much in its head at once (its "context"). In Claude Code, when a session gets long, two commands tidy it up.</p>
+<ul class="plain">
+  <li><b><code>/compact</code> (summarise and keep going)</b>: swaps the chat so far for a short summary, freeing up room. Use it when you're still on the same job. You can say what to keep, e.g. <code>/compact keep the car list and the shipping dates</code>.</li>
+  <li><b><code>/clear</code> (start fresh)</b>: wipes the chat and starts clean. When you move to a different job, this gives better answers and costs almost nothing.</li>
+  <li><b>It also happens on its own</b>: as a session nears the limit, Claude Code summarises automatically, so long jobs don't stop half-way (<code>/autocompact</code> changes when).</li>
+  <li><b>What survives a summary</b>: your CLAUDE.md, the last few files Claude touched (up to five) and the skills you used are read back in. The small details of the chat get squashed — so put important rules in your CLAUDE.md or the permission settings, not just in the chat.</li>
+  <li><b>Tell it how to summarise</b>: add a heading <code># Compact instructions</code> to your CLAUDE.md with a line like "when summarising, keep auction deadlines, prices and buyer names", and every summary follows it.</li>
+</ul>
+<ul>
+  <li><a href="https://code.claude.com/docs/en/context-window">What survives compaction (official)</a><span class="tag">Official</span><span>Exactly what gets read back in and what gets summarised.</span></li>
+</ul>
+
 <h3>Move 2 — Put the boring jobs on autopilot</h3>
 <p class="note">Anything you do the same way every week can become a skill or a scheduled task. Describe it like you'd explain it to a new employee.</p>
 <div class="prompt">Every time a buyer says they've paid for a car, I do this: find the payment and show it to me (I'll confirm it in my bank myself), mark the invoice as paid in my accounting software (freee / Money Forward), tell the buyer we've got it, and book the car for shipping. Turn this into a skill I can run by name.
