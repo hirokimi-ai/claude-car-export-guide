@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E🚗%3C/text%3E%3C/svg%3E">
+<title>Claude for Your Car Export Business — The No-Fuss Guide</title>
+<style>
+:root { --bg:#faf9f5; --card:#fff; --ink:#1f1e1d; --sub:#6b6a65; --accent:#c96442; --accent-soft:#f4e4dc; --line:#e8e6dc; --ok:#4a7c59; }
+@media (prefers-color-scheme: dark) { :root { --bg:#1f1e1d; --card:#2a2927; --ink:#f0eee6; --sub:#a8a69c; --line:#3a3936; --accent-soft:#4a3229; --ok:#7fb08c; } }
+* { box-sizing:border-box; }
+html { scroll-padding-top:150px; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.65 -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-text-size-adjust:100%; }
+a { color:var(--accent); }
+.top { position:sticky; top:0; z-index:10; background:var(--bg); border-bottom:1px solid var(--line); }
+.bar { max-width:920px; margin:0 auto; padding:10px 16px 6px; display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+.brand { font-weight:700; font-size:17px; color:var(--ink); text-decoration:none; margin-right:auto; }
+#q { flex:1 1 220px; max-width:340px; font:inherit; font-size:15px; padding:6px 12px; border:1px solid var(--line); border-radius:999px; background:var(--card); color:var(--ink); }
+.progress { max-width:920px; margin:0 auto; padding:0 16px; display:flex; align-items:center; gap:10px; font-size:12px; color:var(--sub); }
+.ptrack { flex:1; max-width:260px; height:6px; border-radius:3px; background:var(--line); overflow:hidden; }
+.pfill { height:100%; background:var(--accent); width:0; transition:width .3s; }
+.ptext { white-space:nowrap; }
+.tabs { max-width:920px; margin:0 auto; padding:6px 12px 0; display:flex; gap:2px; overflow-x:auto; scrollbar-width:none; }
+.tabs::-webkit-scrollbar { display:none; }
+.tab { flex:none; display:flex; align-items:center; gap:6px; padding:8px 12px 10px; font-size:14px; color:var(--sub); text-decoration:none; border-bottom:3px solid transparent; white-space:nowrap; }
+.tab:hover { color:var(--ink); }
+.tab[aria-current="page"] { color:var(--ink); font-weight:700; border-bottom-color:var(--accent); }
+.n { display:inline-grid; place-items:center; min-width:22px; height:22px; padding:0 5px; border-radius:11px; background:var(--line); color:var(--ink); font-size:12px; font-weight:700; }
+.tab[aria-current="page"] .n, .ph .n { background:var(--accent); color:#fff; }
+.tc { font-size:11px; color:var(--sub); font-weight:400; }
+.tc.done { color:var(--ok); }
+main { max-width:920px; margin:0 auto; padding:24px 16px 64px; }
+.js .panel { display:none; }
+.js .panel.active { display:block; animation:fade .2s; }
+@keyframes fade { from { opacity:0; transform:translateY(4px); } to { opacity:1; } }
+.ph { font-size:24px; margin:0 0 6px; display:flex; align-items:center; gap:10px; }
+.ph .n { min-width:30px; height:30px; border-radius:15px; font-size:15px; }
+.lead, .note { color:var(--sub); margin:0 0 16px; }
+.note { font-size:14px; }
+.hero { font-size:18px; margin:0 0 16px; }
+h2 { font-size:19px; border-left:4px solid var(--accent); padding-left:10px; margin:28px 0 8px; }
+h3 { font-size:16px; margin:20px 0 8px; }
+.block > h2:first-child { margin-top:8px; }
+.block + .block { margin-top:12px; }
+ul { list-style:none; padding:0; margin:0; display:grid; gap:8px; }
+li { position:relative; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 54px 10px 14px; transition:opacity .2s, border-color .2s; }
+li > a { font-weight:600; text-decoration:none; }
+li > a:hover { text-decoration:underline; }
+li > span:not(.tag) { display:block; color:var(--sub); font-size:14px; }
+.tag { display:inline-block; font-size:11px; padding:1px 7px; border-radius:4px; background:var(--line); color:var(--ink); margin-left:6px; vertical-align:2px; font-weight:400; }
+li.done { opacity:.6; border-color:var(--ok); }
+li.done > a { color:var(--ok); }
+.ck { position:absolute; top:50%; right:12px; transform:translateY(-50%); width:32px; height:32px; border-radius:16px; border:2px solid var(--line); background:var(--bg); color:transparent; font-size:16px; font-weight:700; cursor:pointer; display:grid; place-items:center; padding:0; }
+.ck:hover { border-color:var(--ok); color:var(--ok); }
+li.done .ck, .ck.demo { background:var(--ok); border-color:var(--ok); color:#fff; }
+.ck.demo { position:static; display:inline-grid; transform:none; width:22px; height:22px; font-size:12px; vertical-align:-5px; cursor:default; }
+.howto { display:grid; gap:6px; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 16px; font-size:15px; }
+.howto b { display:inline-grid; place-items:center; width:20px; height:20px; border-radius:10px; background:var(--accent-soft); color:var(--accent); font-size:12px; margin-right:6px; }
+.cards { display:grid; grid-template-columns:repeat(auto-fill, minmax(250px, 1fr)); gap:10px; }
+.card { display:grid; grid-template-columns:auto 1fr; gap:2px 10px; align-items:start; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px; text-decoration:none; color:var(--ink); transition:border-color .15s, transform .15s; }
+.card:hover { border-color:var(--accent); transform:translateY(-2px); }
+.card b { grid-row:span 3; display:grid; place-items:center; min-width:32px; height:32px; padding:0 6px; border-radius:16px; background:var(--accent); color:#fff; font-size:14px; }
+.card .t { font-weight:700; }
+.card .d { color:var(--sub); font-size:13px; line-height:1.5; }
+.card .cnt { font-size:12px; color:var(--sub); }
+.card .cnt.done { color:var(--ok); font-weight:700; }
+.pager { display:flex; justify-content:space-between; gap:10px; margin-top:32px; padding-top:16px; border-top:1px solid var(--line); }
+.pager a { flex:1; max-width:48%; text-decoration:none; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 14px; color:var(--ink); }
+.pager a:hover { border-color:var(--accent); }
+.pager a small { display:block; color:var(--sub); font-size:12px; }
+.pager a.next { text-align:right; margin-left:auto; }
+.glossary { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:6px 16px; margin:12px 0 0; }
+.glossary div { padding:8px 0; border-bottom:1px solid var(--line); }
+.glossary div:last-child { border-bottom:none; }
+.glossary dt { font-weight:700; display:inline; }
+.glossary dd { display:inline; margin:0 0 0 8px; color:var(--sub); }
+body.searching .panel { display:block; }
+body.searching .panel[data-panel="home"], body.searching .pager, body.searching .lead { display:none; }
+body.searching .ph { font-size:18px; margin-top:24px; }
+.hide { display:none !important; }
+mark { background:var(--accent-soft); color:inherit; border-radius:2px; }
+#noresult { color:var(--sub); padding:24px 0; }
+footer { color:var(--sub); font-size:13px; margin-top:40px; }
+@media (max-width:600px) { .ph { font-size:20px; } li { padding-right:50px; } .pager a { font-size:14px; } }
+.prompt { position:relative; white-space:pre-wrap; background:var(--card); border:1px dashed var(--accent); border-radius:10px; padding:12px 84px 12px 14px; margin:0 0 10px; font-size:15px; line-height:1.55; }
+.copy { position:absolute; top:10px; right:10px; font:inherit; font-size:13px; font-weight:700; padding:5px 12px; border-radius:999px; border:none; background:var(--accent); color:#fff; cursor:pointer; }
+.copy.ok { background:var(--ok); }
+.copy.demo { position:static; display:inline-block; padding:1px 8px; font-size:12px; cursor:default; }
+.warn { background:#fdf0d5; color:#5a4210; border:1px solid #e9c46a; border-radius:10px; padding:12px 14px; font-size:15px; margin:0 0 16px; }
+.warn a { color:#8a5a00; font-weight:600; }
+@media (prefers-color-scheme: dark) { .warn { background:#3d3218; color:#f3e2b3; border-color:#7a6224; } .warn a { color:#f3c766; } }
+.tip { background:var(--accent-soft); border-radius:10px; padding:10px 14px; font-size:15px; margin:16px 0 0; }
+ul.plain li { padding-right:14px; }
+ol.rules { padding-left:22px; margin:0 0 20px; display:grid; gap:10px; }
+ol.rules li { padding-right:14px; }
+li > span a { color:var(--accent); }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="#home">Claude for Car Exporters</a>
+    <input id="q" type="search" placeholder="Search (e.g. Xero, invoice, video)" aria-label="Search this guide">
+  </div>
+  <div class="progress"><div class="ptrack"><div class="pfill"></div></div><span class="ptext"></span></div>
+  <nav class="tabs" aria-label="Steps"><a class="tab" href="#home" data-tab="home"><span class="n">0</span>Start<span class="tc" data-count="home"></span></a><a class="tab" href="#setup" data-tab="setup"><span class="n">1</span>Get Claude<span class="tc" data-count="setup"></span></a><a class="tab" href="#learn" data-tab="learn"><span class="n">2</span>Watch<span class="tc" data-count="learn"></span></a><a class="tab" href="#connect" data-tab="connect"><span class="n">3</span>Connect<span class="tc" data-count="connect"></span></a><a class="tab" href="#plugins" data-tab="plugins"><span class="n">4</span>Plugins<span class="tc" data-count="plugins"></span></a><a class="tab" href="#agent" data-tab="agent"><span class="n">5</span>Your agent<span class="tc" data-count="agent"></span></a><a class="tab" href="#playbook" data-tab="playbook"><span class="n">6</span>Playbook<span class="tc" data-count="playbook"></span></a><a class="tab" href="#safety" data-tab="safety"><span class="n">7</span>Stay safe<span class="tc" data-count="safety"></span></a><a class="tab" href="#more" data-tab="more"><span class="n">8</span>Later<span class="tc" data-count="more"></span></a></nav>
+</header>
+<main>
+<div id="noresult" hidden>Nothing found. Try another word.</div>
+<section class="panel" data-panel="home">
+<p class="hero">Your own AI assistant for the car export business — set up in an afternoon, <b>no coding, no tech skills</b>.</p>
+<div class="howto">
+  <div><b>1</b> Go through the tabs left to right. Each one is short.</div>
+  <div><b>2</b> Tap the <span class="ck demo">✓</span> on the right when you've done or watched something<span class="save"> (it's saved on this device)</span>.</div>
+  <div><b>3</b> See a dashed box with a <span class="copy demo">Copy</span> button? Copy it, paste it into Claude, done.</div>
+</div>
+
+<h2>What you'll end up with</h2>
+<ul class="plain">
+  <li>Claude reads your email, your books (Xero or MYOB) and your files, and <b>tells you each morning what needs you</b>.</li>
+  <li>It <b>drafts replies to buyers in their own language</b>, writes car listings, makes quotes and chases unpaid invoices.</li>
+  <li>It keeps a <b>tracker of every car</b> — bought, paid, booked, on the water, delivered.</li>
+  <li>Boring weekly jobs <b>run on a schedule</b> without you asking.</li>
+  <li><b>Nothing gets sent, paid or changed without your OK</b> — once you flip one setting to "ask me first" (step 1 shows you, 2 minutes).</li>
+</ul>
+
+<h2>The steps</h2>
+<div class="cards">
+  <a class="card" href="#setup"><b>1</b><span class="t">Get Claude</span><span class="d">Plan, apps, sign in. About 15 minutes.</span><span class="cnt" data-count="setup"></span></a>
+  <a class="card" href="#learn"><b>2</b><span class="t">Watch a video or two</span><span class="d">Short, plain-English videos. Start with the 8-minute one.</span><span class="cnt" data-count="learn"></span></a>
+  <a class="card" href="#connect"><b>3</b><span class="t">Connect your tools</span><span class="d">Email, Xero/MYOB, Drive, payments. Click "Connect", log in, done.</span><span class="cnt" data-count="connect"></span></a>
+  <a class="card" href="#plugins"><b>4</b><span class="t">Add the plugins</span><span class="d">Ready-made skills for running a small business.</span><span class="cnt" data-count="plugins"></span></a>
+  <a class="card" href="#agent"><b>5</b><span class="t">Make it YOUR agent</span><span class="d">Teach it your business in one chat, then put jobs on autopilot.</span><span class="cnt" data-count="agent"></span></a>
+  <a class="card" href="#playbook"><b>6</b><span class="t">Car export playbook</span><span class="d">Copy-and-paste instructions for your everyday jobs.</span><span class="cnt" data-count="playbook"></span></a>
+  <a class="card" href="#safety"><b>7</b><span class="t">Stay safe</span><span class="d">Five rules so it never sends or pays the wrong thing.</span></a>
+  <a class="card" href="#more"><b>8</b><span class="t">Later / for your tech helper</span><span class="d">Optional extras. Skip for now.</span><span class="cnt" data-count="more"></span></a>
+</div>
+</section>
+
+<section class="panel" data-panel="setup">
+<h1 class="ph"><span class="n">1</span>Get Claude</h1>
+<p class="lead">About 15 minutes. You need a <b>paid plan</b> — the agent features (Cowork, plugins, scheduled tasks) aren't on the free plan. Start with <b>Pro</b>; move up to Max only if you keep hitting the limits.</p>
+<ul>
+  <li><a href="https://claude.com/pricing">Pick a plan</a><span class="tag">Start here</span><span>Pro is enough to start. Sign up with your work email.</span></li>
+  <li><a href="https://claude.com/download">Download the Claude desktop app</a><span>Mac or Windows. This is where you'll do most things.</span></li>
+  <li><a href="https://apps.apple.com/app/claude-by-anthropic/id6473753684">Get the Claude phone app</a><span>iPhone (Android: search "Claude" in the Play Store). Same account — check on jobs from the yard or the port.</span></li>
+  <li><a href="https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork">Get started with Cowork</a><span class="tag">Official help</span><span>Cowork is the mode where Claude actually does the work for you, not just chats.</span></li>
+  <li><a href="https://support.claude.com/en/articles/15520349-use-cowork-on-web-desktop-and-mobile">Use Cowork on computer and phone</a><span>Start a job on the computer, check it on your phone.</span></li>
+</ul>
+<div class="warn"><b>Do this before anything else (2 minutes):</b> on a paid plan Claude starts in <b>Auto</b> mode, which can run actions without asking you. In the message box, switch the permission setting to <b>Manual</b>. Later, when you connect email, Xero and so on, set anything that <b>sends, pays, signs or changes records</b> to <b>Always ask</b> (or <b>Blocked</b>). <a href="https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork">Official help on permission modes</a></div>
+<p class="tip"><b>Tip:</b> Stuck anywhere? Just ask Claude: <i>"I'm not a tech person. Walk me through this one step at a time."</i> It's good at that.</p>
+<nav class="pager"></nav>
+</section>
+
+<section class="panel" data-panel="learn">
+<h1 class="ph"><span class="n">2</span>Watch a video or two</h1>
+<p class="lead">You don't need all of these. Watch the first one. If you like it, watch one longer one on the weekend.</p>
+<h3>Start here (short)</h3>
+<ul>
+  <li><a href="https://www.youtube.com/watch?v=r2vYObllqJU">Claude AI Tutorial for Beginners (Step-by-Step)</a><span class="tag">Kevin Stratvert</span><span class="tag">8 min · 1.7M views</span><span>Very clear basics: emails, summaries, projects, connectors, skills.</span></li>
+  <li><a href="https://www.youtube.com/watch?v=ODGszmB-2j4">Anthropic's NEW Claude for Small Business — Absolute Beginner Tutorial</a><span class="tag">Automate with Marc</span><span class="tag">20 min</span><span>The small-business plugin you'll install in step 4, shown end to end.</span></li>
+</ul>
+<h3>Cowork — the "does the work for you" mode</h3>
+<ul>
+  <li><a href="https://www.youtube.com/watch?v=tf_KmDNZXzI">Claude Cowork — Full Course for Beginners</a><span class="tag">Tech With Tim</span><span class="tag">24 min · 240k views</span><span>How to hand Claude real jobs on your computer.</span></li>
+  <li><a href="https://www.youtube.com/watch?v=stEVjMHMt-Q">Claude Cowork Full Tutorial for Beginners</a><span class="tag">Mikey Vibe Coding</span><span class="tag">35 min</span><span>Another angle on Cowork, slower pace.</span></li>
+</ul>
+<h3>The long ones (weekend viewing)</h3>
+<ul>
+  <li><a href="https://www.youtube.com/watch?v=KehcONjBUE8">Claude for Beginners: Full Course (2026)</a><span class="tag">Sean McCloskey</span><span class="tag">51 min · 125k views</span><span>No coding, all in the desktop app, real examples.</span></li>
+  <li><a href="https://www.youtube.com/watch?v=9oJySubZRSA">The Ultimate Beginner's Guide to Claude AI</a><span class="tag">Metics Media</span><span class="tag">60 min · 3.6M views</span><span>Six levels, from your first message to Claude working while you're away.</span></li>
+</ul>
+<h3>Free official courses (Claude Academy)</h3>
+<ul>
+  <li><a href="https://academy.claude.com/courses/claude-101">Claude 101</a><span class="tag">Beginner</span><span>The official basics course.</span></li>
+  <li><a href="https://academy.claude.com/courses/ai-fluency-for-small-businesses">AI Fluency for small businesses</a><span class="tag">Beginner</span><span>Made for small business owners — how to hand work to AI and check it.</span></li>
+  <li><a href="https://academy.claude.com/courses/introduction-to-claude-cowork">Introduction to Claude Cowork</a><span class="tag">Beginner</span><span>Cowork, scheduled tasks, working away from your desk.</span></li>
+</ul>
+<nav class="pager"></nav>
+</section>
+
+<section class="panel" data-panel="connect">
+<h1 class="ph"><span class="n">3</span>Connect your tools (connectors / MCP)</h1>
+<p class="lead">A <b>connector</b> lets Claude see and use one of your apps — your email, your books, your files. (Under the hood many of them use something called <b>MCP</b> — you don't need to know how it works.) You click <b>Connect</b>, log in to that app, and that's it. Only connect what you actually use.</p>
+<p class="note">Where: in Claude, open <b>Customize → Connectors</b> (or the <b>+</b> button in the message box). Browse the full list at <a href="https://claude.com/connectors">claude.com/connectors</a>.</p>
+<h3>Must-have for a car exporter</h3>
+<ul>
+  <li><a href="https://claude.com/connectors">Gmail <i>or</i> Microsoft 365 (Outlook)</a><span class="tag">Email</span><span>Buyer enquiries, shipping confirmations, invoices — it all lives in email. Connect whichever you use. (If it's Microsoft 365, add that connector separately — it doesn't come with the plugin.)</span></li>
+  <li><a href="https://claude.com/connectors">Google Drive + Google Calendar</a><span class="tag">Files &amp; diary</span><span>Car photos, the stock list spreadsheet, export documents, pickup and vessel dates.</span></li>
+  <li><a href="https://claude.com/connectors">Xero <i>or</i> MYOB</a><span class="tag">Accounting</span><span>Invoices, bills, who's paid and who hasn't. Both are supported by the Small Business plugin.</span></li>
+  <li><a href="https://claude.com/connectors">Airwallex</a><span class="tag">Foreign currency</span><span>If you get paid in USD, NZD, JPY and so on. Lets Claude match overseas payments to invoices. (Use PayPal or Stripe instead if that's what you use.)</span></li>
+</ul>
+<h3>Handy extras</h3>
+<ul>
+  <li><a href="https://claude.com/connectors">Docusign</a><span class="tag">Contracts</span><span>Send sale agreements for signature once you've approved them.</span></li>
+  <li><a href="https://claude.com/connectors">Canva</a><span class="tag">Design</span><span>Turn car photos into tidy listing images and social posts.</span></li>
+  <li><a href="https://claude.com/connectors">HubSpot</a><span class="tag">Buyer list (CRM)</span><span>Only if you want a proper list of buyers and follow-ups. A Google Sheet is fine to start.</span></li>
+</ul>
+<h3>Anything not on the list (WhatsApp, auction sites, shipping line websites…)</h3>
+<ul>
+  <li><a href="https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome">Claude in Chrome</a><span class="tag">Most websites</span><span>A Chrome add-on that lets Claude read and click around websites for you — auction listings, shipping schedules, booking portals. Some sites are blocked, and a web page can contain hidden instructions that trick it, so keep it on Manual and away from your bank. Read <a href="https://support.claude.com/en/articles/12902428-use-claude-in-chrome-safely">Use Claude in Chrome safely</a> first.</span></li>
+  <li><a href="https://docs.zapier.com/mcp/setup/claude">Zapier connector</a><span class="tag">No code</span><span>One connector that reaches thousands of other apps. Good for apps that don't have their own connector.</span></li>
+  <li><a href="https://academy.claude.com/courses/claude-101/connecting-your-tools">Lesson: Connecting your tools</a><span class="tag">Official</span><span>Short official lesson on what connecting means and how permissions work.</span></li>
+</ul>
+<p class="tip"><b>Easiest way:</b> after installing the plugin in step 4, just say <i>"Help me connect my tools"</i>. Its setup skill asks what you use and connects them with you.</p>
+<nav class="pager"></nav>
+</section>
+
+<section class="panel" data-panel="plugins">
+<h1 class="ph"><span class="n">4</span>Add the plugins</h1>
+<p class="lead">A <b>plugin</b> is a bundle of ready-made skills. Install it once and Claude already knows how to do a whole set of business jobs — you just say what you want in plain English.</p>
+<p class="note">Where: <a href="https://claude.com/plugins">claude.com/plugins</a>, or in the app under <b>Customize → Plugins</b>.</p>
+<h3>Install this one first</h3>
+<ul>
+  <li><a href="https://academy.claude.com/tutorials/how-to-install-the-claude-for-small-business-plugin">Claude for Small Business plugin</a><span class="tag">Top pick</span><span>Morning brief, invoice chasing, paying bills, month-end close for your accountant, cash-flow forecast, inbox sorting, quotes and proposals, contract review. Works with Xero, MYOB, Gmail, Outlook, Airwallex, Docusign, Canva. This page shows how to install it.</span></li>
+  <li><a href="https://www.anthropic.com/news/claude-for-small-business">What's in Claude for Small Business</a><span class="tag">Announcement</span><span>The short overview from Anthropic.</span></li>
+  <li><a href="https://academy.claude.com/tutorials/using-claude-for-your-small-business">Using Claude for your small business</a><span class="tag">Video</span><span>Walkthrough of three real jobs: the Monday brief, payroll and the month-end close.</span></li>
+</ul>
+<h3>Useful add-ons</h3>
+<ul>
+  <li><a href="https://claude.com/plugins">Sales plugin</a><span>Research buyers, draft outreach, follow up on leads.</span></li>
+  <li><a href="https://claude.com/plugins">Customer Support plugin</a><span>Sort incoming questions and draft answers — handy when buyers ask the same things over and over.</span></li>
+  <li><a href="https://claude.com/plugins">Productivity plugin</a><span>Tasks, calendar and daily to-dos in one place.</span></li>
+</ul>
+<p class="note">Once installed: type <b>/</b> in the message box to see the skills, or just describe the job and Claude picks the right one.</p>
+<nav class="pager"></nav>
+</section>
+
+<section class="panel" data-panel="agent">
+<h1 class="ph"><span class="n">5</span>Make it YOUR agent</h1>
+<p class="lead">This is the bit that turns Claude from "a chatbot" into "your assistant who knows the business". Three moves, one chat each.</p>
+
+<h3>Move 1 — Teach it your business (10 minutes, one time)</h3>
+<p class="note">Copy this, paste it into Claude (Cowork), and answer its questions. When it shows the result, press <b>Save plugin</b>.</p>
+<div class="prompt">Customize the "small-business" plugin for me based on my company.
+
+About me: I run a small used-car export business in Australia. I buy used cars (auctions, dealers, private sellers), get them ready, and ship them to buyers overseas. Every week I: answer buyer enquiries (some not in English), send photos and quotes, invoice in different currencies, chase payments, book shipping and keep track of where each car is, and get the export paperwork right.
+
+Ask me anything else you need to know, one question at a time, and keep it simple. I'm not a tech person.</div>
+
+<h3>Move 2 — Put the boring jobs on autopilot</h3>
+<p class="note">Anything you do the same way every week can become a skill or a scheduled task. Describe it like you'd explain it to a new employee.</p>
+<div class="prompt">Every time a buyer says they've paid for a car, I do this: check the money has actually landed in my account, mark the invoice as paid in my accounting software, tell the buyer we've got it, and book the car for shipping. Turn this into a skill I can run by name.
+
+The skill should only PREPARE things: show me the payment it found, the invoice change, the email to the buyer and the shipping booking, and wait for me to approve each one. Never mark anything as paid, send, or book on its own.</div>
+<div class="prompt">Every Monday at 7am my time (Australia), make me a one-page summary I can read in Claude: cars in stock, cars sold last week, money in and out, overdue invoices, and cars currently on the water with their ETA. Only read and summarise — don't send or change anything. Show me the scheduled task before you set it up.</div>
+<p class="note">Then open <b>Scheduled</b> in the sidebar and check the first run worked. If a step needs your approval, the run waits for you, so it may stop half-way until you say yes.</p>
+<ul>
+  <li><a href="https://support.claude.com/en/articles/13854387">Scheduled tasks — official help</a><span>How jobs run on a timetable, even when your computer is off.</span></li>
+  <li><a href="https://academy.claude.com/courses/introduction-to-claude-cowork/scheduled-tasks">Lesson: What Cowork can do for you</a><span class="tag">Video</span><span>Scheduled tasks and working away from your desk.</span></li>
+</ul>
+
+<h3>Move 3 — An agent that comes to you (optional)</h3>
+<ul>
+  <li><a href="https://academy.claude.com/tutorials/use-claude-duet">Claude Duet</a><span class="tag">Research preview</span><span>A separate phone app: you message Claude like a coworker, it sends you a morning brief and pings you when something needs you. It's still rolling out country by country with a waitlist — check <a href="https://claude.com/duet">claude.com/duet</a> to see if it's open in Australia yet.</span></li>
+</ul>
+<nav class="pager"></nav>
+</section>
+
+<section class="panel" data-panel="playbook">
+<h1 class="ph"><span class="n">6</span>Car export playbook</h1>
+<p class="lead">Copy, paste, swap the bits in [brackets]. Claude shows you drafts first — nothing goes out until you say so.</p>
+
+<h3>Every morning</h3>
+<div class="prompt">Give me my morning brief: new buyer enquiries, payments that came in, overdue invoices, and any shipping updates. One screen, most urgent first.</div>
+
+<h3>Buyers</h3>
+<div class="prompt">Draft replies to today's buyer enquiries. Reply in each buyer's own language, keep it friendly and short, and include the price if I've already quoted them. Show me the drafts before sending anything.</div>
+<div class="prompt">Here are photos and notes for a car [attach photos]. Write a listing: a title, key specs, honest condition notes and a short description for overseas buyers. Also give me a version in [language].</div>
+<div class="prompt">Make a quote for [buyer name] for the [year, make, model], price [amount] AUD, shipped to [port, country]. Show the total in AUD and in [their currency], say which exchange rate you used and where it came from, state which currency they must pay in, add "Quote valid for [7] days", and list clearly what is and isn't included. Draft only — I'll check it before it goes out.</div>
+
+<h3>Money</h3>
+<div class="prompt">Which invoices are overdue? Draft a polite reminder for each one — a bit firmer for anything more than two weeks late. Don't send, show me first.</div>
+<div class="prompt">Work out my profit on each car sold this month: buy price, repairs, transport, shipping, fees, and the sale price in AUD. Where the buyer has paid, use the actual AUD amount that landed in my account; where they haven't, use an estimate and mark it clearly as an estimate. Flag any car where I made less than [amount] AUD.</div>
+
+<h3>Cars and shipping</h3>
+<div class="prompt">Make me a simple spreadsheet in my Google Drive to track every car: stock number, VIN, buy price, costs, sale price, buyer, payment status, shipping booking, vessel, ETA and paperwork status. Then fill it in from my emails.</div>
+<div class="prompt">Using Chrome, check the schedule on [shipping company website] for vehicles going to [port] in the next four weeks, and give me the options in a table with dates and cut-offs. Just read — don't log in, fill in forms or book anything.</div>
+<div class="prompt">I'm exporting a [year, make, model] from Australia to [country]. Draft a starting checklist in two parts: (1) the Australian export steps and paperwork, and (2) the destination country's import rules for this car (for example age limits, inspections, duties, left/right-hand-drive rules). Then list the questions I should ask my customs broker. This is only a draft for my broker to confirm — don't tell me anything is OK to ship.</div>
+
+<h3>When you're not sure what to ask</h3>
+<div class="prompt">Look at my last month of emails and invoices. What are the three jobs I spend the most time on that you could take off my hands? Set up the first one with me now.</div>
+<nav class="pager"></nav>
+</section>
+
+<section class="panel" data-panel="safety">
+<h1 class="ph"><span class="n">7</span>Stay safe</h1>
+<p class="lead">Five rules. Two minutes to set up, then stick to them.</p>
+<ol class="rules">
+  <li><b>Set it to ask first.</b> Permission setting in the message box: <b>Manual</b>. For each connected app, set anything that sends, pays, signs or changes records to <b>Always ask</b> (or <b>Blocked</b>). Then read every approval before you tap it.</li>
+  <li><b>Check the details, not just the total.</b> Before approving a reminder, quote or report, check the <b>person</b> it goes to, the <b>car / VIN</b>, the <b>amount</b> and the <b>currency</b> against your own records. Ask "where did that number come from?" — it will tell you.</li>
+  <li><b>Customs, tax and legal calls are yours.</b> Claude can draft checklists and questions, but your customs broker or freight forwarder confirms export and import rules, and your accountant confirms tax.</li>
+  <li><b>Keep customer data tight.</b> Only connect the apps you need. Keep the car tracker spreadsheet private (check its Share settings), and don't paste passports or bank details into chats unless you have to. Check how your plan handles your data (link below).</li>
+  <li><b>Websites can trick it.</b> With Claude in Chrome, keep it on Manual, keep it out of your bank and payment sites, and stop it if it does something you didn't ask for.</li>
+</ol>
+<ul>
+  <li><a href="https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork">Cowork permission modes (Auto / Manual)</a><span class="tag">Official</span><span>Where the "ask me first" settings are.</span></li>
+  <li><a href="https://support.claude.com/en/articles/12902428-use-claude-in-chrome-safely">Use Claude in Chrome safely</a><span class="tag">Official</span><span>Worth a five-minute read before you install it.</span></li>
+  <li><a href="https://support.claude.com/en/articles/12902446-claude-in-chrome-permissions-guide">Claude in Chrome permissions guide</a><span class="tag">Official</span><span>Which sites it may use and when it has to ask.</span></li>
+  <li><a href="https://support.claude.com/en/articles/8325621-i-would-like-to-input-sensitive-data-into-my-chats-with-claude-who-can-view-my-conversations">Sensitive data: who can see your chats</a><span class="tag">Official</span><span>How your conversations and data are handled.</span></li>
+  <li><a href="https://www.abf.gov.au/importing-exporting-and-manufacturing/exporting/how-to-export/export-requirements">Australian Border Force — export requirements</a><span class="tag">Government</span><span>The official starting point for exporting from Australia.</span></li>
+  <li><a href="https://academy.claude.com/use-cases/organize-your-business-finances">Organize your business finances</a><span class="tag">Official example</span><span>Shows the "check it before you trust it" habit with real invoice data.</span></li>
+</ul>
+<nav class="pager"></nav>
+</section>
+
+<section class="panel" data-panel="more">
+<h1 class="ph"><span class="n">8</span>Later / for your tech helper</h1>
+<p class="lead">Skip this for now. Come back once the basics are running — or forward this tab to whoever helps you with computers.</p>
+<ul>
+  <li><a href="https://github.com/XeroAPI/xero-mcp-server">Xero MCP server (official, by Xero)</a><span class="tag">Technical</span><span>A deeper Xero connection for Claude Desktop. Needs a bit of setup — a job for your tech helper.</span></li>
+  <li><a href="https://github.com/anthropics/knowledge-work-plugins">Knowledge Work plugins (source)</a><span class="tag">Technical</span><span>Where the business plugins live. Your helper can tweak them to fit exactly how you work.</span></li>
+  <li><a href="https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome">Claude in Chrome — full setup guide</a><span>Install, sign in, pin to the toolbar.</span></li>
+  <li><a href="https://claude.com/product/cowork">Cowork product page</a><span>Everything Cowork can do.</span></li>
+  <li><a href="https://code.claude.com/docs/en/agent-sdk/overview">Claude Agent SDK</a><span class="tag">Developers</span><span>For building a fully custom agent in code — e.g. one that talks to your own stock system. Only if you hire a developer.</span></li>
+</ul>
+<nav class="pager"></nav>
+</section>
+
+<footer>Links checked December 2026. Apps and plans change — if something looks different, ask Claude what's changed.<br>Not affiliated with Anthropic. Put together by a mate.</footer>
+</main>
+<script>
+(function () {
+  var KEY = 'cce-done-v1';
+  var done = {};
+  var canSave = true;
+  try {
+    localStorage.setItem(KEY + '-test', '1'); localStorage.removeItem(KEY + '-test');
+    done = JSON.parse(localStorage.getItem(KEY)) || {};
+  } catch (e) { canSave = false; }
+  function save() {
+    if (!canSave) return;
+    try { localStorage.setItem(KEY, JSON.stringify(done)); }
+    catch (e) { var hs = document.querySelector('.howto .save'); if (hs) hs.textContent = ' (saving failed on this device, so ticks may disappear)'; }
+  }
+  if (!canSave) {
+    var hs = document.querySelector('.howto .save');
+    if (hs) hs.textContent = ' (this browser can\'t save it, so ticks disappear when you close the page)';
+  }
+
+  document.documentElement.classList.add('js');
+  var panels = Array.prototype.slice.call(document.querySelectorAll('.panel'));
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var order = panels.map(function (p) { return p.dataset.panel; });
+  var names = {};
+  tabs.forEach(function (t) { names[t.dataset.tab] = t.childNodes[1].textContent; });
+
+  // Checkboxes on every link item
+  var items = Array.prototype.slice.call(document.querySelectorAll('.panel ul:not(.plain) > li')).filter(function (li) {
+    return li.querySelector(':scope > a');
+  });
+  items.forEach(function (li) {
+    var a = li.querySelector(':scope > a');
+    var id = a.getAttribute('href') + '|' + a.textContent.trim();
+    li.dataset.id = id;
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'ck';
+    b.textContent = '✓';
+    li.appendChild(b);
+    b.addEventListener('click', function () {
+      if (canSave) { try { done = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {} }
+      if (done[id]) { delete done[id]; } else { done[id] = 1; }
+      save(); render();
+    });
+  });
+
+  function render() {
+    var total = 0, fin = 0, per = {}, seen = {};
+    items.forEach(function (li) {
+      var on = !!done[li.dataset.id];
+      li.classList.toggle('done', on);
+      li.querySelector('.ck').setAttribute('aria-label', on ? 'Mark as not done' : 'Mark as done');
+      li.querySelector('.ck').setAttribute('aria-pressed', on ? 'true' : 'false');
+      var k = li.closest('.panel').dataset.panel;
+      per[k] = per[k] || [0, 0];
+      per[k][1]++;
+      if (on) per[k][0]++;
+      if (!seen[li.dataset.id]) { seen[li.dataset.id] = 1; total++; if (on) fin++; }
+    });
+    document.querySelectorAll('[data-count]').forEach(function (el) {
+      var c = per[el.dataset.count];
+      if (!c) { el.textContent = ''; return; }
+      el.textContent = el.classList.contains('tc') ? c[0] + '/' + c[1] : (c[0] === c[1] ? '✓ Done' : c[0] + ' of ' + c[1] + ' done');
+      el.classList.toggle('done', c[0] === c[1]);
+    });
+    var pct = total ? Math.round(fin / total * 100) : 0;
+    document.querySelector('.pfill').style.width = pct + '%';
+    document.querySelector('.ptext').textContent = 'Progress ' + fin + ' / ' + total + ' (' + pct + '%)';
+  }
+
+  // Copy buttons on prompt boxes
+  document.querySelectorAll('.prompt').forEach(function (box) {
+    var text = box.textContent.trim();
+    box.dataset.text = text.toLowerCase();
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'copy'; b.textContent = 'Copy';
+    b.setAttribute('aria-label', 'Copy this instruction');
+    box.appendChild(b);
+    b.addEventListener('click', function () {
+      function ok() { b.textContent = 'Copied ✓'; b.classList.add('ok'); setTimeout(function () { b.textContent = 'Copy'; b.classList.remove('ok'); }, 1800); }
+      function fallback() {
+        var ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta);
+        ta.select(); ta.setSelectionRange(0, text.length);
+        var good = false;
+        try { good = document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+        if (good) { ok(); return; }
+        var r = document.createRange(); r.selectNodeContents(box.firstChild);
+        var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r);
+        b.textContent = 'Selected — now copy';
+        b.setAttribute('aria-label', 'Text selected. Use Copy from your device menu, or Command+C / Ctrl+C');
+      }
+      if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(ok, fallback); else fallback();
+    });
+  });
+
+  // Prev / next buttons
+  panels.forEach(function (p, i) {
+    var nav = p.querySelector('.pager');
+    if (!nav) return;
+    var prev = order[i - 1], next = order[i + 1];
+    if (prev) nav.insertAdjacentHTML('beforeend', '<a class="prev" href="#' + prev + '"><small>← Back</small>' + names[prev] + '</a>');
+    if (next) nav.insertAdjacentHTML('beforeend', '<a class="next" href="#' + next + '"><small>Next →</small>' + names[next] + '</a>');
+  });
+
+  var current = null;
+  function show(key, target) {
+    if (order.indexOf(key) < 0) key = 'home';
+    panels.forEach(function (p) { p.classList.toggle('active', p.dataset.panel === key); });
+    tabs.forEach(function (t) {
+      var on = t.dataset.tab === key;
+      if (on) t.setAttribute('aria-current', 'page'); else t.removeAttribute('aria-current');
+      if (on) t.scrollIntoView({ block: 'nearest', inline: 'center' });
+    });
+    if (target) { target.scrollIntoView(); }
+    else if (current !== null && current !== key) { window.scrollTo(0, 0); }
+    current = key;
+  }
+
+  function route() {
+    var h = location.hash.slice(1);
+    try { h = decodeURIComponent(h); } catch (e) { h = ''; }
+    if (!h || h === 'route') return show('home');
+    if (order.indexOf(h) >= 0) return show(h);
+    // Other anchors open the tab that contains them
+    var el = document.getElementById(h);
+    var p = el && el.closest('.panel');
+    show(p ? p.dataset.panel : 'home', el);
+  }
+  window.addEventListener('hashchange', function () { clearSearch(); route(); });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.metaKey || e.ctrlKey || e.altKey || e.shiftKey) return;
+    var onTab = e.target.classList && e.target.classList.contains('tab');
+    if ((!onTab && /^(INPUT|TEXTAREA|SELECT|BUTTON|A)$/.test(e.target.tagName)) || document.body.classList.contains('searching')) return;
+    var i = order.indexOf(current), to = null;
+    if (e.key === 'ArrowRight' && i < order.length - 1) to = order[i + 1];
+    if (e.key === 'ArrowLeft' && i > 0) to = order[i - 1];
+    if (!to) return;
+    location.hash = to;
+    if (onTab) { var t = document.querySelector('.tab[data-tab="' + to + '"]'); if (t) t.focus(); }
+  });
+
+  // Search across all tabs
+  var q = document.getElementById('q');
+  var searchables = items.concat(Array.prototype.slice.call(document.querySelectorAll('.prompt')));
+  searchables.forEach(function (el) { if (!el.dataset.text) el.dataset.text = el.textContent.toLowerCase(); });
+  function clearSearch() {
+    if (!q.value) return;
+    q.value = '';
+    applySearch();
+  }
+  function applySearch() {
+    var term = q.value.trim().toLowerCase();
+    document.body.classList.toggle('searching', !!term);
+    searchables.forEach(function (el) { el.classList.toggle('hide', !!term && el.dataset.text.indexOf(term) < 0); });
+    var any = false;
+    document.querySelectorAll('.prompt').forEach(function (p) { if (term && !p.classList.contains('hide')) any = true; });
+    document.querySelectorAll('.panel ul:not(.plain)').forEach(function (list) {
+      var vis = !term || list.querySelector(':scope > li:not(.hide)');
+      list.classList.toggle('hide', !vis);
+      if (term && vis) any = true;
+      // hide the heading/note right before an emptied list
+      var prev = list.previousElementSibling;
+      while (prev && (prev.tagName === 'P' || prev.tagName === 'H3')) {
+        prev.classList.toggle('hide', !vis);
+        if (prev.tagName === 'H3') break;
+        prev = prev.previousElementSibling;
+      }
+    });
+    panels.forEach(function (p) {
+      if (p.dataset.panel === 'home') return;
+      p.classList.toggle('hide', !!term && !p.querySelector('ul:not(.plain) > li:not(.hide), .prompt:not(.hide)'));
+    });
+    // hide headings and notes whose group has nothing left
+    document.querySelectorAll('.panel h3').forEach(function (h) {
+      var group = [], el = h.nextElementSibling;
+      while (el && !/^(H2|H3|NAV)$/.test(el.tagName)) { group.push(el); el = el.nextElementSibling; }
+      var content = group.filter(function (g) { return g.classList.contains('prompt') || g.tagName === 'UL' || g.tagName === 'OL'; });
+      var vis = !term || !content.length || content.some(function (g) { return !g.classList.contains('hide'); });
+      h.classList.toggle('hide', !vis);
+      group.forEach(function (g) { if (/^(P|DIV)$/.test(g.tagName) && !g.classList.contains('prompt')) g.classList.toggle('hide', !vis); });
+    });
+    document.querySelectorAll('.panel ol.rules').forEach(function (o) { o.classList.toggle('hide', !!term); });
+    document.getElementById('noresult').hidden = !term || any;
+    if (!term) route();
+  }
+  q.addEventListener('input', applySearch);
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || !q.value) return;
+    var same = a.getAttribute('href') === location.hash || (a.getAttribute('href') === '#home' && !location.hash);
+    clearSearch();
+    if (same) { e.preventDefault(); route(); }
+  });
+
+  render();
+  route();
+})();
+</script>
+</body>
+</html>
