@@ -250,6 +250,47 @@ My accounting software is [freee / Money Forward] and my tax accountant is Japan
 
 Ask me anything else you need to know, one question at a time, and keep it simple. I'm not a tech person.</div>
 
+<h3 id="claude-md">Extra — Your "about me" file (CLAUDE.md)</h3>
+<p class="note">Each new Cowork or Claude Code job starts without remembering your last chat. A small file called <b>CLAUDE.md</b> fixes that: you write down who you are and how you like things done, and Claude reads it automatically at the start of every job.</p>
+<ul class="plain">
+  <li><b>For everything you do</b> → <code>~/.claude/CLAUDE.md</code> (a file in the hidden <code>.claude</code> folder in your home folder). Who you are, your business, how you like answers, your must-follow rules. <b>Make this one first.</b> The desktop Cowork app reads it too (with a few limits).</li>
+  <li><b>For one folder only</b> → a <code>CLAUDE.md</code> inside that folder (for example your "Website" folder). In Claude Code, type <code>/init</code> in that folder and Claude drafts one for you.</li>
+</ul>
+<p class="note"><b>Easiest way:</b> paste this into Cowork on your computer (or Claude Code) and answer the questions. Claude writes the file for you.</p>
+<div class="prompt">I want a personal "about me" file at ~/.claude/CLAUDE.md that you read before every job. Ask me one question at a time about:
+- who I am (an Australian living in Japan, running a used-car export business), what I'm good at, and how comfortable I am with computers
+- what I want help with (auctions, buyers, money, shipping, paperwork, my website)
+- how I like answers (plain English, short, Japanese terms in brackets where useful)
+- rules you must always follow (show me before sending, paying, bidding, booking or deleting anything; tell me the cost before using credits)
+Then write it as short, specific bullet points, under 200 lines. Show it to me before saving, and save it only after I say OK. If the file already exists, don't overwrite it — suggest what to add. Never put passwords, bank details or my licence number in it.</div>
+<div class="prompt"># About me
+- Australian living in Japan. I run a small used-car export business
+- I buy at Japanese dealer auctions online and ship to buyers overseas
+- Not a tech person: no jargon, and explain any technical word in one line
+
+# What I want help with
+- Auction sheets, max bids, buyer replies, quotes, invoices, shipping, export paperwork, my website
+
+# How to talk to me
+- Plain English, short, answer first
+- Keep Japanese terms in brackets when I'll need them with Japanese people (e.g. 輸出抹消登録)
+- If there are options, recommend one and say why
+
+# Always
+- Show me before sending, paying, bidding, booking, publishing or deleting anything, and wait for my OK
+- Tell me the cost (credits, fees) before doing anything that costs money
+- Never guess auction codes, deadlines or customs rules — say what needs checking
+- My accounting software is [freee / Money Forward]</div>
+<ul class="plain">
+  <li><b>Check it's working</b>: in Claude Code, type <code>/memory</code> to see and edit the file, and <code>/context all</code> — your file should be listed under "Memory files".</li>
+  <li><b>Grow it</b>: if you correct Claude on the same thing twice, say "add this to my CLAUDE.md".</li>
+  <li><b>Keep it short and specific</b>: "show me before sending" works better than "be careful". Anthropic recommends under 200 lines.</li>
+  <li><b>It's a request, not a lock</b>: for things that must never happen without you, use the permission settings (Always ask / Blocked) from step 1.</li>
+</ul>
+<ul>
+  <li><a href="https://code.claude.com/docs/en/memory">How Claude remembers your project (CLAUDE.md)</a><span class="tag">Official</span><span>Where the files go, /init, /memory and auto memory, explained in detail.</span></li>
+</ul>
+
 <h3>Move 2 — Put the boring jobs on autopilot</h3>
 <p class="note">Anything you do the same way every week can become a skill or a scheduled task. Describe it like you'd explain it to a new employee.</p>
 <div class="prompt">Every time a buyer says they've paid for a car, I do this: find the payment and show it to me (I'll confirm it in my bank myself), mark the invoice as paid in my accounting software (freee / Money Forward), tell the buyer we've got it, and book the car for shipping. Turn this into a skill I can run by name.
